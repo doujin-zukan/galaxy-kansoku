@@ -119,3 +119,5 @@
   Search Consoleサイトマップ送信・登録リクエスト、
   既存観測所の姉妹サイトへGalaxy追加、日報対象へ追加。
 - アップロード対象合計: 22件・約2.61MiB（2,732,116バイト、STATUS.md追記前実測）。
+
+- 2026-12-11：存在しないURLが404でなく500になる欠陥の横展開修正。404.html生成が無かったため生成を追加し、生成器に `writePage(".htaccess", "ErrorDocument 404 /404.html\n")` をads.txt出力直後へ追加（node --check OK）。本番反映はdaily-update実行後。
